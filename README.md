@@ -46,37 +46,27 @@ It provides class probabilities and Grad-CAM visualizations to help inspect imag
 
 
 
-## Application Screenshots
+## \## Application Screenshots
 
 
 
-### 1\. Home Screen
-
-
+\### 1. HomeScreen
 
 !\[DefectVision Home Screen](screenshots/home.png)
 
 
 
-### 2\. Defect Prediction
-
-
+\### 2.Defect Prediction
 
 !\[Defect Prediction Results](screenshots/prediction.png)
 
 
 
-### 3\. Grad-CAM Explainability
-
-
+\### 3.Grad-CAM Explainability
 
 !\[Grad-CAM Visualization](screenshots/gradcam.png)
 
-
-
-## Dataset
-
-
+## 
 
 Dataset: \[NEU Surface Defect Database (NEU-DET)](https://www.kaggle.com/datasets/kaustubhdikshit/neu-surface-defect-database)
 
