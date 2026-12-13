@@ -1,4 +1,4 @@
-﻿# DefectVision
+# DefectVision
 
 
 
@@ -14,7 +14,7 @@ It provides class probabilities and Grad-CAM visualizations to help inspect imag
 
 
 
-> \*\*Research prototype notice:\*\* This project was developed and evaluated using the NEU-DET dataset. It is not validated for production inspection or safety-critical decisions.
+> \\\*\\\*Research prototype notice:\\\*\\\* This project was developed and evaluated using the NEU-DET dataset. It is not validated for production inspection or safety-critical decisions.
 
 
 
@@ -50,7 +50,7 @@ It provides class probabilities and Grad-CAM visualizations to help inspect imag
 
 
 
-### 1. Home Screen
+### 1\. Home Screen
 
 
 
@@ -58,7 +58,7 @@ It provides class probabilities and Grad-CAM visualizations to help inspect imag
 
 
 
-### 2. Defect Prediction
+### 2\. Defect Prediction
 
 
 
@@ -66,7 +66,7 @@ It provides class probabilities and Grad-CAM visualizations to help inspect imag
 
 
 
-### 3. Grad-CAM Explainability
+### 3\. Grad-CAM Explainability
 
 
 
@@ -170,35 +170,37 @@ python -m streamlit run app.py
 
 DefectVision/
 
-â”œâ”€â”€ app.py
+|-- app.py
 
-â”œâ”€â”€ resnet50\_best.pth
+|-- resnet50\_best.pth
 
-â”œâ”€â”€ requirements.txt
+|-- requirements.txt
 
-â”œâ”€â”€ README.md
+|-- README.md
 
-â”œâ”€â”€ screenshots/
+|-- screenshots/
 
-â”‚   â”œâ”€â”€ home.png
+|   |-- home.png
 
-â”‚   â”œâ”€â”€ prediction.png
+|   |-- prediction.png
 
-â”‚   â””â”€â”€ gradcam.png
+|   |-- gradcam.png
 
-â”œâ”€â”€ docs/
+|-- docs/
 
-â”‚   â”œâ”€â”€ EVALUATION.md
+|   |-- EVALUATION.md
 
-â”‚   â””â”€â”€ MODEL\_CARD.md
+|   |-- MODEL\_CARD.md
 
-â””â”€â”€ artifacts/
+|-- artifacts/
 
 ```
 
 
 
-## Limitations and Future Improvements
+
+
+## Limitations and Future Improvements 
 
 
 
@@ -235,5 +237,4 @@ DefectVision/
 
 
 Please check the dataset and model-weight terms before redistribution. A separate license for the project code may be added after reviewing applicable rights.
-
 
