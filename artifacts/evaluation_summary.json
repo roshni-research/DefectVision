@@ -1,0 +1,14 @@
+{
+    "custom_cnn_accuracy": 0.7694444444444445,
+    "resnet50_accuracy": 1.0,
+    "validation_images": 360,
+    "classes": [
+        "crazing",
+        "inclusion",
+        "patches",
+        "pitted_surface",
+        "rolled-in_scale",
+        "scratches"
+    ],
+    "exact_cross_split_duplicates": 0
+}
