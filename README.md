@@ -1,8 +1,8 @@
-\# DefectVision
+﻿# DefectVision
 
 
 
-\### AI-Powered Industrial Surface Defect Classification
+### AI-Powered Industrial Surface Defect Classification
 
 
 
@@ -18,7 +18,7 @@ It provides class probabilities and Grad-CAM visualizations to help inspect imag
 
 
 
-\## Features
+## Features
 
 
 
@@ -46,11 +46,11 @@ It provides class probabilities and Grad-CAM visualizations to help inspect imag
 
 
 
-\## Application Screenshots
+## Application Screenshots
 
 
 
-\### 1. Home Screen
+### 1. Home Screen
 
 
 
@@ -58,7 +58,7 @@ It provides class probabilities and Grad-CAM visualizations to help inspect imag
 
 
 
-\### 2. Defect Prediction
+### 2. Defect Prediction
 
 
 
@@ -66,7 +66,7 @@ It provides class probabilities and Grad-CAM visualizations to help inspect imag
 
 
 
-\### 3. Grad-CAM Explainability
+### 3. Grad-CAM Explainability
 
 
 
@@ -74,7 +74,7 @@ It provides class probabilities and Grad-CAM visualizations to help inspect imag
 
 
 
-\## Dataset
+## Dataset
 
 
 
@@ -96,7 +96,7 @@ The dataset is not included in this repository. Please obtain it from the origin
 
 
 
-\## Model and Evaluation
+## Model and Evaluation
 
 
 
@@ -124,7 +124,7 @@ See \[Evaluation](docs/EVALUATION.md) and \[Model Card](docs/MODEL\_CARD.md).
 
 
 
-\## Installation
+## Installation
 
 
 
@@ -162,7 +162,7 @@ python -m streamlit run app.py
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
@@ -170,35 +170,35 @@ python -m streamlit run app.py
 
 DefectVision/
 
-├── app.py
+â”œâ”€â”€ app.py
 
-├── resnet50\_best.pth
+â”œâ”€â”€ resnet50\_best.pth
 
-├── requirements.txt
+â”œâ”€â”€ requirements.txt
 
-├── README.md
+â”œâ”€â”€ README.md
 
-├── screenshots/
+â”œâ”€â”€ screenshots/
 
-│   ├── home.png
+â”‚   â”œâ”€â”€ home.png
 
-│   ├── prediction.png
+â”‚   â”œâ”€â”€ prediction.png
 
-│   └── gradcam.png
+â”‚   â””â”€â”€ gradcam.png
 
-├── docs/
+â”œâ”€â”€ docs/
 
-│   ├── EVALUATION.md
+â”‚   â”œâ”€â”€ EVALUATION.md
 
-│   └── MODEL\_CARD.md
+â”‚   â””â”€â”€ MODEL\_CARD.md
 
-└── artifacts/
+â””â”€â”€ artifacts/
 
 ```
 
 
 
-\## Limitations and Future Improvements
+## Limitations and Future Improvements
 
 
 
@@ -216,7 +216,7 @@ DefectVision/
 
 
 
-\## Acknowledgements
+## Acknowledgements
 
 
 
@@ -230,9 +230,10 @@ DefectVision/
 
 
 
-\## License
+## License
 
 
 
 Please check the dataset and model-weight terms before redistribution. A separate license for the project code may be added after reviewing applicable rights.
+
 
