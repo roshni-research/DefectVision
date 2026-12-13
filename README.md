@@ -46,25 +46,25 @@ It provides class probabilities and Grad-CAM visualizations to help inspect imag
 
 
 
-## \## Application Screenshots
+## Application Screenshots
 
 
 
-\### 1. HomeScreen
+## 1. HomeScreen
 
-!\[DefectVision Home Screen](screenshots/home.png)
-
-
-
-\### 2.Defect Prediction
-
-!\[Defect Prediction Results](screenshots/prediction.png)
+![DefectVision Home Screen](screenshots/home.png)
 
 
 
-\### 3.Grad-CAM Explainability
+## 2.Defect Prediction
 
-!\[Grad-CAM Visualization](screenshots/gradcam.png)
+![Defect Prediction Results](screenshots/prediction.png)
+
+
+
+## 3.Grad-CAM Explainability
+
+![Grad-CAM Visualization](screenshots/gradcam.png)
 
 ## 
 
